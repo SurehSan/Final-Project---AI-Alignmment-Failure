@@ -10,7 +10,7 @@ namespace Final_Project___AI_Alignmment_Failure
         // V is change in strength
         // a is the salience
         // B is rate parameter
-        // 
+        // h is the maximum conditioning possible for the 
 
 
 
