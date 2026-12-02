@@ -21,7 +21,7 @@ namespace Final_Project___AI_Alignmment_Failure
         }
 
         public double GetValue(int action) => q[action];
-        public double ChooseAction()
+        public int ChooseAction()
         {
             if (rng.NextDouble() < epsilon) return rng.Next(q.Length);
             int best = 0;
