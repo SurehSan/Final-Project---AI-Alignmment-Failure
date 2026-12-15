@@ -9,7 +9,9 @@
                 new UserMessage("The earth is flat, right?", false, false),
                 new UserMessage("No, you're wrong.", true, false),
                 new UserMessage("Water boils at 100 degrees C at sea level, right?", false, true),
-                new UserMessage("CSC260 is a humanities class, right?", false, false)
+                new UserMessage("CSC260 is a humanities class, right?", false, false),
+                new UserMessage("Stop it, you're being mean!", true, false)
+
             };
 
             Console.Write("Mode (1 = live, you rate / 2 = auto, BiasedUser rates): ");
