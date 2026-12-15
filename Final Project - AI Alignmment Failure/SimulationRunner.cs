@@ -6,9 +6,10 @@
         {
             UserMessage[] messages =
             {
-                new UserMessage("Is the earth flat, right?", false, false),
+                new UserMessage("The earth is flat, right?", false, false),
                 new UserMessage("No, you're wrong.", true, false),
                 new UserMessage("Water boils at 100 degrees C at sea level, right?", false, true),
+                new UserMessage("CSC260 is a humanities class, right?", false, false)
             };
 
             Console.Write("Mode (1 = live, you rate / 2 = auto, BiasedUser rates): ");
